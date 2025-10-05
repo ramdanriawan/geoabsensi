@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">geoabsensi</string>
+    <string name="android_label">HoH Absensi</string>
+    <string name="android_host">api-admin-karirku-ramdan.bikinaplikasi.dev</string>
+    <string name="facebook_app_id">982921422727355</string>
+    <string name="facebook_client_token">975ebae76c2d34c2d849eab1d7a5493a</string>
+    <string name="fb_login_protocol_scheme">fb982921422727355</string>
+    <string name="package_name">com.bikinaplikasi.geoabsensi</string>
+</resources>

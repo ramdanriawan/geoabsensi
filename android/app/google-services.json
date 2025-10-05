@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "164142746922",
+    "project_id": "geoabsensi-3faee",
+    "storage_bucket": "geoabsensi-3faee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:164142746922:android:285b6cfbd8ca77ac69a253",
+        "android_client_info": {
+          "package_name": "com.bikinaplikasi.geoabsensi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4vNnsm8BluqfkpwNk2MwT-TsUq9sLVmw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

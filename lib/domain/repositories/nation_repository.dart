@@ -1,0 +1,4 @@
+
+abstract class NationRepository {
+  getSource();
+}
